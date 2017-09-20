@@ -2,6 +2,17 @@ Welcome to the gtkplatform wiki!
 
 Here's some notes on applications, and some screenshots.
 
+# quicknanobrowser
+
+## Noted issues
+
+* Requires patching of QtWebEngine
+* Resizing flickers inside the window; I assume that there's some kind of threading going on inside Chromium.
+
+## gtkplatform
+
+![gtkplatform quicknanobrowser](https://camo.githubusercontent.com/97e1a49884e81199f100b0dbe062ee57552481ff/68747470733a2f2f71746c2e6d652f31363842463139314341444141383831374536314536373536334633383839432e706e67)
+
 # Qt Creator
 
 ## Noted issues
