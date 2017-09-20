@@ -18,6 +18,7 @@ Here's some notes on applications, and some screenshots.
 ## Noted issues
 
 * Menus and other popups are positioned incorrectly: some are offset by around the size of the window decorations, others appear in the top left.
+* Native menus sometimes go missing
 
 ## gtkplatform
 
