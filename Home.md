@@ -7,6 +7,7 @@ Here's some notes on applications, and some screenshots.
 ## Noted issues
 
 * Right click menu is not correctly placed
+* Warning dialog about opening links is strangely sized
 
 ## gtkplatform
 
