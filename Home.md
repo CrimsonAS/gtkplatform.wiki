@@ -6,7 +6,7 @@ Here's some notes on applications, and some screenshots.
 
 ## Noted issues
 
-* Right click menu is not working
+* Right click menu is not correctly placed
 
 ## gtkplatform
 
@@ -26,7 +26,7 @@ Here's some notes on applications, and some screenshots.
 
 ## Noted issues
 
-* Menus and other popups are positioned incorrectly: some are offset by around the size of the window decorations, others appear in the top left.
+* Some popups are positioned incorrectly and appear in the top left, due to not being parented properly.
 
 ## gtkplatform
 
