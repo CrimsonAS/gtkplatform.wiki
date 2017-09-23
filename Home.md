@@ -25,10 +25,6 @@ Here's some notes on applications, and some screenshots. In many cases, there ar
 
 # Qt Creator
 
-## Noted issues
-
-* Some popups are positioned incorrectly and appear in the top left, due to not being parented properly.
-
 ## gtkplatform
 
 ![gtkplatform Qt Creator](https://camo.githubusercontent.com/142e0b6d4e59a5f695fec8bebf47408e28b06c73/68747470733a2f2f71746c2e6d652f45334430324242383744443133433430433244454630384532343430423733352e706e67)
