@@ -1,6 +1,6 @@
 Welcome to the gtkplatform wiki!
 
-Here's some notes on applications, and some screenshots.
+Here's some notes on applications, and some screenshots. In many cases, there are comparison shots with other platform plugins, to demonstrate differences. Unless noted otherwise, these screenshots were taken on stock Fedora 26 on a 4k screen.
 
 # ricochet
 
