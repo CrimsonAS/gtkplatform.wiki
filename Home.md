@@ -6,8 +6,8 @@ Here's some notes on applications, and some screenshots. In many cases, there ar
 
 ## Noted issues
 
-* Right click menu is not correctly placed
-* Warning dialog about opening links is strangely sized
+
+* Warning dialog about opening links is strangely sized (see [the upstream bug](https://github.com/ricochet-im/ricochet/issues/559))
 
 ## gtkplatform
 
